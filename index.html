@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Yvan Nathan Kra | Développeur web</title>
+    <meta
+      name="description"
+      content="Portfolio de Yvan Nathan Kra, développeur d'applications en Côte d'Ivoire."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;600&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <div id="loader"><span class="logo">YNK.</span></div>
+    <div id="cursor"></div>
+    <canvas id="particles"></canvas>
+    <header id="nav">
+      <a class="logo" href="#accueil">YNK.</a>
+      <button id="burger" aria-label="Menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav id="menu">
+        <a href="#accueil">Accueil</a><a href="#apropos">À propos</a
+        ><a href="#competences">Compétences</a><a href="#projets">Projets</a
+        ><a href="#parcours">Parcours</a><a href="#contact">Contact</a
+        ><a class="btn cv" href="assets/cv/CV_Yvan_Nathan_KRA.pdf" download
+          >Télécharger mon CV</a
+        >
+      </nav>
+    </header>
+    <main>
+      <section id="accueil" class="hero">
+        <i class="orb"></i><i class="orb two"></i>
+        <h1>Salut, moi c'est <span id="name">YVAN NATHAN KRA</span> 👋</h1>
+        <p class="job">Je suis <span id="typed">développeur web</span></p>
+        <p>Je conçois des expériences digitales modernes et interactives.</p>
+        <div class="row">
+          <a class="btn magnetic" href="#projets">Mes projets</a
+          ><a class="btn ghost magnetic" href="#contact">Contactez-moi</a>
+        </div>
+        <div class="row social"></div>
+        <a class="scroll" href="#apropos" aria-label="Défiler"></a>
+      </section>
+      <section id="apropos">
+        <h2>À propos</h2>
+        <div class="about reveal">
+          <div class="photo">
+            <img
+              src="assets/images/photo.jpg"
+              alt="Photo de Yvan Nathan Kra"
+              onerror="this.onerror=null;this.src='assets/images/placeholder.svg'"
+            />
+          </div>
+          <div class="glass">
+            <p>
+              Étudiant en Côte d'Ivoire, formé en Réseau et Génie Logiciel à
+              PIGIER, j'ai obtenu le BTS IDA (Informatique, Développement
+              d'Applications) en 2026.
+            </p>
+            <p>
+              J'apprends vite, je suis curieux et rigoureux. Mon objectif :
+              poursuivre en Licence professionnelle, en management et
+              développement.
+            </p>
+            <a
+              class="btn cv magnetic"
+              href="assets/cv/CV_Yvan_Nathan_KRA.pdf"
+              download
+              >Télécharger mon CV</a
+            >
+          </div>
+        </div>
+      </section>
+      <section id="competences">
+        <h2>Compétences</h2>
+        <div class="grid" id="skills"></div>
+      </section>
+      <section id="projets">
+        <h2>Projets</h2>
+        <div class="row" id="filters"></div>
+        <div class="grid" id="cards"></div>
+      </section>
+      <section id="parcours">
+        <h2>Parcours</h2>
+        <ol class="timeline">
+          <i id="line"></i>
+          <li class="glass reveal">
+            <b>2023 – 2024</b>
+            <h3>Baccalauréat série D</h3>
+            <p>Formation : Groupe Scolaire des Enseignants d'Adiaké.</p>
+          </li>
+          <li class="glass reveal">
+            <b>2024 – 2025</b>
+            <h3>Licence 1 Réseau et Génie Logiciel</h3>
+            <p>Formation : PIGIER Côte d'Ivoire.</p>
+          </li>
+          <li class="glass reveal">
+            <b>2025 – 2026</b>
+            <h3>Licence 2 et BTS IDA</h3>
+            <p>Formation : PIGIER Côte d'Ivoire.</p>
+          </li>
+          <li class="glass reveal">
+            <b>Expérience académique</b>
+            <h3>Gestion informatisée du pont à péage HKB</h3>
+            <p>Projet réalisé en duo.</p>
+          </li>
+          <li class="glass reveal">
+            <b>Certification</b>
+            <h3>Spécialiste Microsoft Excel 2016</h3>
+          </li>
+        </ol>
+      </section>
+      <section id="contact">
+        <h2>Contact</h2>
+        <form id="form" class="glass reveal" novalidate>
+          <label>Nom<input name="name" required /><small></small></label>
+          <label
+            >Email<input name="email" type="email" required /><small></small
+          ></label>
+          <label>Sujet<input name="subject" required /><small></small></label>
+          <label
+            >Message<textarea name="message" rows="5" required></textarea
+            ><small></small
+          ></label>
+          <button class="btn magnetic">Envoyer</button>
+          <p id="status" role="status"></p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <span class="logo">YNK.</span>
+      <nav>
+        <a href="#apropos">À propos</a><a href="#projets">Projets</a
+        ><a href="#contact">Contact</a>
+      </nav>
+      <div class="social"></div>
+      <p>© <span id="year"></span> Yvan Nathan Kra</p>
+      <a href="#accueil" class="btn ghost">Retour en haut</a>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/contact.js"></script>
+  </body>
+</html>
