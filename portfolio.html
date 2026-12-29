@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10130f">
+    <meta
+      name="description"
+      content="Portfolio de Yvan Nathan Kra, étudiant en Réseaux et Génie Logiciel : compétences, projets et formation."
+    >
+    <title>Yvan Nathan Kra — Portfolio développeur</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <script src="portfolio.js" defer></script>
+  </head>
+  <body>
+    <!-- Navigation principale et accès rapide aux rubriques du portfolio. -->
+    <header class="wrap topbar">
+      <a class="brand" href="#accueil">yvan-nathan-kra<b>.dev</b></a>
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="mainNav"
+      >
+        Menu
+      </button>
+      <nav id="mainNav" aria-label="Navigation principale">
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#formation">Formation</a>
+        <a href="#profil">Profil</a>
+        <a href="#contact" class="nav-cta">Contact ↗</a>
+      </nav>
+    </header>
+
+    <main >
+      <!-- Présentation, photo et quelques repères sur le parcours. -->
+      <section class="wrap hero" id="accueil">
+        <div>
+          <div class="eyebrow">Étudiant développeur · Côte d’Ivoire</div>
+          <h1><span class="ligne">J’apprends.</span><span class="ligne">Je conçois.</span><em class="ligne">Je développe.</em></h1>
+          <p class="hero-copy">
+            Bonjour, je suis <strong>Kra Blahdéhé Yvan Nathan </strong>, étudiant en Réseaux
+            et Génie Logiciel à PIGIER Côte d’Ivoire. Je m’intéresse au
+            développement web, aux applications et à la conception de bases de
+            données. Curieux et rigoureux, j’aime apprendre de nouvelles compétences pour ma
+            future carrière de dev fullstack.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#projets">
+              Explorer mes projets <span class="arrow">↘</span>
+            </a>
+            <a class="button secondary" href="#contact">
+              Me contacter <span class="arrow">↗</span>
+            </a>
+          </div>
+        </div>
+        <figure class="portrait-scene">
+          <div class="portrait-halo" aria-hidden="true"></div>
+          <div class="portrait-frame">
+            <!-- IMAGE : place ta photo "profil.jpg" à côté de ce fichier -->
+            <span class="photo-vide">Ta photo ici</span>
+            <img id="photoProfil" src="profil.jpg" alt="Portrait de Yvan Nathan Kra">
+          </div>
+          <figcaption class="portrait-label">
+            <b>YNK</b> · Étudiant développeur
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="wrap facts" aria-label="Repères">
+        <div class="fact">
+          <strong>2026</strong>
+          <span>BTS IDA obtenu, session 2026</span>
+        </div>
+        <div class="fact">
+          <strong>L2</strong>
+          <span>Réseaux et Génie Logiciel · PIGIER CI</span>
+        </div>
+        <div class="fact">
+          <strong>Excel 2016</strong>
+          <span>Certifié spécialiste Microsoft Excel</span>
+        </div>
+      </section>
+
+      <!-- Compétences, technologies et outils étudiés. -->
+      <section class="wrap content" id="competences">
+        <div class="section-head">
+          <div>
+            <div class="kicker">01 — Domaines de compétence</div>
+            <h2>Mes outils de développement.</h2>
+          </div>
+          <p class="section-note">
+            Compétences acquises en formation et mises en pratique dans mes
+            projets académiques.
+          </p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="card-id">01 / WEB</span>
+            <h3>Développement web</h3>
+            <p>
+              Concevoir et réaliser un site à partir d’une maquette, puis
+              construire des interfaces adaptées au besoin.
+            </p>
+            <div class="chips">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+            </div>
+          </article>
+          <article class="card">
+            <span class="card-id">02 / APPLICATIONS</span>
+            <h3>Développement d’applications</h3>
+            <p>
+              Concevoir des applications de bureau et développer des
+              fonctionnalités reliées à des données.
+            </p>
+            <div class="chips">
+              <span class="chip">VB.NET</span>
+              <span class="chip">PHP</span>
+              <span class="chip">CRUD</span>
+            </div>
+          </article>
+          <article class="card">
+            <span class="card-id">03 / DONNÉES &amp; OUTILS</span>
+            <h3>Bases de données</h3>
+            <p>
+              Modéliser un système d’information, interroger des données et
+              organiser le travail sur le code.
+            </p>
+            <div class="chips">
+              <span class="chip">MCD / MLD</span>
+              <span class="chip">MySQL</span>
+              <span class="chip">SQL</span>
+              <span class="chip">Git</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">Access</span>
+              <span class="chip">phpmyadmin</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="skill-heading">
+          <h3>Langages, technologies et outils</h3>
+          <p>Utilisés ou étudiés pendant ma formation et mes projets.</p>
+        </div>
+        <div class="skill-grid" aria-label="Liste des compétences et outils">
+          <article class="skill-card">
+            <span class="skill-logo">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+            </span>
+            <div><h4>HTML5</h4><p>Structure web</p></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-logo">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+            </span>
+            <div><h4>CSS3</h4><p>Styles web</p></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-logo">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+            </span>
+            <div><h4>JavaScript</h4><p>Interactions web</p></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-logo">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+            </span>
+            <div><h4>C</h4><p>Langage C</p></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-logo">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+            </span>
+            <div><h4>PHP</h4><p>Applications web</p></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-logo">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+            </span>
+            <div><h4>MySQL</h4><p>Bases de données</p></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-logo">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualbasic/visualbasic-original.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+            </span>
+            <div><h4>VB.NET</h4><p>Applications de bureau</p></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-logo">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+            </span>
+            <div><h4>Git</h4><p>Gestion de versions</p></div>
+          </article>
+          <article class="skill-card">
+            <span class="skill-logo">
+              <img
+                src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+            </span>
+            <div><h4>GitHub</h4><p>Hébergement de code</p></div>
+          </article>
+        </div>
+        <p class="section-note skill-note">
+          Logos fournis par
+          <a href="https://github.com/devicons/devicon" target="_blank" rel="noreferrer">Devicon</a>.
+        </p>
+        <p class="section-note tools-note">
+          Autres outils pratiqués : phpMyAdmin et Microsoft Excel 2016. Git,
+          GitHub et JavaScript font partie de mes connaissances techniques.
+        </p>
+      </section>
+
+      <!-- Projets académiques et boutons de filtrage par domaine. -->
+      <section class="wrap content content-tight" id="projets">
+        <div class="section-head">
+          <div>
+            <div class="kicker">02 — Divers · Projets académiques</div>
+            <h2>Du concret, en équipe et en solo.</h2>
+          </div>
+          <p class="section-note">
+            Projets réalisés en duo ou en solo dans le cadre de ma Licence 2 en
+            Informatique à PIGIER Côte d’Ivoire et après avoir appris 
+            des compétences en auto didacte.
+          </p>
+        </div>
+        <div class="filterbar" role="group" aria-label="Filtrer les projets">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">
+            Tous les projets
+          </button>
+          <button class="filter" type="button" data-filter="web" aria-pressed="false">
+            Web
+          </button>
+          <button class="filter" type="button" data-filter="data" aria-pressed="false">
+            Bases de données
+          </button>
+          <button class="filter" type="button" data-filter="app" aria-pressed="false">
+            Applications
+          </button>
+        </div>
+        <!-- Rempli par portfolio.js à partir du tableau "projets". -->
+        <div class="projects" id="projectList"></div>
+        <p class="section-note filter-status" id="filterStatus" aria-live="polite"></p>
+      </section>
+
+      <!-- Études et diplômes présentés dans l’ordre chronologique. -->
+      <section class="wrap content content-tight" id="formation">
+        <div class="section-head">
+          <div>
+            <div class="kicker">03 — Formation</div>
+            <h2>Mon parcours académique.</h2>
+          </div>
+          <p class="section-note">
+            Formation en informatique, réseaux et génie logiciel à PIGIER Côte
+            d’Ivoire.
+          </p>
+        </div>
+        <div class="timeline">
+          <article class="row">
+            <span class="date-range">2025 — 2026</span>
+            <div>
+              <h3>Licence 2 — Réseaux et Génie Logiciel</h3>
+              <p>
+                PIGIER Côte d’Ivoire. BTS Informatique,
+                Développement d’Applications (IDA) obtenu, session 2026.
+              </p>
+            </div>
+            <span class="tag">Informatique</span>
+          </article>
+          <article class="row">
+            <span class="date-range">2024 — 2025</span>
+            <div>
+              <h3>Licence 1 — Réseaux et Génie Logiciel</h3>
+              <p>PIGIER Côte d’Ivoire.</p>
+            </div>
+            <span class="tag">Informatique</span>
+          </article>
+          <article class="row">
+            <span class="date-range">2023 — 2024</span>
+            <div>
+              <h3>Baccalauréat série D</h3>
+              <p>Groupe Scolaire des Enseignants d’Adiaké.</p>
+            </div>
+            <span class="tag">Sciences</span>
+          </article>
+        </div>
+      </section>
+
+      <!-- Langues, qualité, informatique et loisirs. -->
+      <section class="wrap content content-tight" id="profil">
+        <div class="section-head">
+          <div>
+            <div class="kicker">04 — Profil</div>
+            <h2>Au-delà du code.</h2>
+          </div>
+          <p class="section-note">
+            Les langues, les qualités personnelles et les centres d’intérêt
+            indiqués dans mon CV.
+          </p>
+        </div>
+        <div class="profile-grid">
+          <article class="profile-card">
+            <h3>Langues</h3>
+            <p><strong>Anglais</strong><br>Niveau A2 — lu, écrit et parlé.</p>
+          </article>
+          <article class="profile-card">
+            <h3>Informatique</h3>
+            <p>Certifié spécialiste Microsoft Excel 2016 <br>Maîtrise de Microsoft Word 2016 <br>Maîtrise de Microsoft PowerPoint 2016</p>
+          </article>
+          <article class="profile-card">
+            <h3>Qualités</h3>
+            <ul>
+              <li>Apprentissage rapide</li>
+              <li>Curiosité et rigueur</li>
+              <li>Un peu de perfectionnisme</li>
+              <li>Soif de connaissance</li>
+            </ul>
+          </article>
+          <article class="profile-card">
+            <h3>Loisirs</h3>
+            <ul class="loisirs">
+              <li><span class="basket" aria-hidden="true">🏀</span> Basketball</li>
+              <li><span class="foot" aria-hidden="true">⚽</span> Football</li>
+              <li><span class="cavalier" aria-hidden="true">♞</span> Échecs</li>
+              <li><span class="livre" aria-hidden="true">📖</span> Lecture</li>
+              <li><span class="manette" aria-hidden="true">🎮</span> Gaming</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Moyens de contact et bouton de copie de l’adresse e-mail. -->
+      <section class="wrap content content-tight" id="contact">
+        <div class="contact">
+          <div>
+            <div class="kicker">05 — Contact</div>
+            <h2>Parlons de votre prochain projet.</h2>
+            <p>
+              Ouvert aux échanges autour du développement, d’un stage ou d’une
+              collaboration.
+            </p>
+          </div>
+          <div class="contact-side">
+            <a class="button" href="mailto:krayvannathan@gmail.com" id="emailLink">
+              krayvannathan@gmail.com <span class="arrow">↗</span>
+            </a>
+            <p><a href="tel:+2250759557871">+225 07 59 55 78 71</a></p>
+            <button type="button" class="copy-state copy-button" id="copyEmail">
+              Copier l’adresse e-mail
+            </button>
+            <div class="copy-state" id="copyStatus" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page : année complétée par JavaScript. -->
+    <footer class="wrap footer">
+      <span>© <span id="year"></span> Blahdéhé Yvan Nathan Kra</span>
+      <span>Portfolio développeur junior · Côte d’Ivoire</span>
+      <a href="mailto:krayvannathan@gmail.com">Me contacter ↗</a>
+    </footer>
+  </body>
+</html>
