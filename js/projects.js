@@ -1,0 +1,65 @@
+// MODIFIE ICI tes liens, compétences et projets
+const SOCIAL = { github: "", linkedin: "" };
+const SKILLS = [
+  ["Frontend", "fa-solid fa-code", ["HTML", "CSS", "JavaScript"]],
+  ["Backend", "fa-solid fa-server", ["PHP", "VB.Net"]],
+  [
+    "Bases de données",
+    "fa-solid fa-database",
+    ["MySQL", "Access", "MCD / MLD"],
+  ],
+  ["Outils", "fa-solid fa-screwdriver-wrench", ["Excel 2016"]],
+  ["Design", "fa-solid fa-pen-ruler", ["Intégration d'une maquette"]],
+];
+const PROJECTS = [
+  {
+    name: "Pont à péage HKB",
+    type: "Web",
+    icon: "🌉",
+    desc: "Gestion informatisée du pont à péage, projet académique en duo.",
+    tech: ["PHP", "MySQL", "HTML/CSS", "JavaScript", "Access"],
+    image: "",
+    github: "",
+    demo: "",
+  },
+  {
+    name: "Site e-commerce",
+    type: "Web",
+    icon: "🛒",
+    desc: "Site marchand statique.",
+    tech: ["HTML", "CSS"],
+    image: "",
+    github: "",
+    demo: "",
+  },
+  {
+    name: "To-do list par jour",
+    type: "Web",
+    icon: "📝",
+    desc: "Liste de tâches quotidienne en JavaScript, avec sauvegarde des données dans le localStorage.",
+    tech: ["JavaScript", "localStorage"],
+    image: "",
+    github: "",
+    demo: "",
+  },
+  {
+    name: "Memory game",
+    type: "Web",
+    icon: "🧠",
+    desc: "Jeu de mémoire, encore en cours aux dernières nouvelles.",
+    tech: [],
+    image: "",
+    github: "",
+    demo: "",
+  },
+  {
+    name: "Spendly (ex-Dépense)",
+    type: "Bureau",
+    icon: "💰",
+    desc: "Application de suivi des dépenses. La V1.0 est terminée avec son installateur ; la V2.0 était prévue en décembre 2026.",
+    tech: ["VB.NET", "Access"],
+    image: "",
+    github: "",
+    demo: "",
+  },
+];

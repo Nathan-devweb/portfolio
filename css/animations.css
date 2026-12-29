@@ -1,0 +1,154 @@
+body::before {
+  content: "";
+  position: fixed;
+  inset: -50%;
+  z-index: -2;
+  background: radial-gradient(circle at 30% 30%, #6366f12e, transparent 35%),
+    radial-gradient(circle at 70% 65%, #22d3ee1f, transparent 35%);
+  animation: drift 18s ease-in-out infinite alternate;
+}
+@keyframes drift {
+  to {
+    transform: translate(8%, -6%) rotate(12deg);
+  }
+}
+#particles {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.orb {
+  position: absolute;
+  right: 8%;
+  top: 22%;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: var(--v);
+  filter: blur(80px);
+  opacity: 0.5;
+  animation: float 7s ease-in-out infinite alternate;
+}
+.orb.two {
+  right: 28%;
+  top: 60%;
+  background: var(--c);
+  width: 140px;
+  height: 140px;
+  animation-delay: -3s;
+}
+@keyframes float {
+  to {
+    translate: 0 -50px;
+  }
+}
+.letter {
+  display: inline-block;
+  white-space: pre;
+}
+.scroll {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  width: 24px;
+  height: 40px;
+  border: 2px solid var(--g);
+  border-radius: 20px;
+}
+.scroll::after {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 6px;
+  width: 4px;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--c);
+  animation: wheel 1.5s infinite;
+}
+@keyframes wheel {
+  to {
+    translate: 0 16px;
+    opacity: 0;
+  }
+}
+.glass.card,
+.project {
+  transition:
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+.card:hover {
+  border-color: var(--c);
+  box-shadow: 0 0 30px #22d3ee40;
+}
+#loader {
+  position: fixed;
+  inset: 0;
+  z-index: 99;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+  animation: out 0.5s 1.2s forwards;
+}
+#loader span {
+  font-size: 3rem;
+  animation: pulse 0.6s infinite alternate;
+}
+@keyframes out {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+@keyframes pulse {
+  to {
+    text-shadow: 0 0 30px var(--c);
+    scale: 1.1;
+  }
+}
+#nav {
+  animation: down 0.8s 1.3s backwards;
+}
+@keyframes down {
+  from {
+    opacity: 0;
+    translate: 0 -30px;
+  }
+}
+.logo {
+  animation: pulse 2s infinite alternate;
+}
+#cursor {
+  position: fixed;
+  left: -20px;
+  top: -20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: radial-gradient(#22d3eecc, transparent 70%);
+  pointer-events: none;
+  z-index: 50;
+  display: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  #cursor {
+    display: block;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+  #loader,
+  #cursor,
+  #particles,
+  .orb {
+    display: none !important;
+  }
+}
